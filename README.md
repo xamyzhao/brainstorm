@@ -8,7 +8,7 @@ the transform models to synthesize training examples for segmentation.
 If you use our code, please cite:
 
 **Data augmentation using learned transforms for one-shot medical image segmentation**  
-[Amy Zhao](https://people.csail.mit.edu/xamyzhao), [Guha Balakrishnan](https://people.csail.mit.edu/balakg/), [Fredo Durand](https://people.csail.mit.edu/fredo), [John Guttag](https://people.csail.mit.edu/guttag), [Adrian V. Dalca](adalca.mit.edu)  
+[Amy Zhao](https://people.csail.mit.edu/xamyzhao), [Guha Balakrishnan](https://people.csail.mit.edu/balakg/), [Fredo Durand](https://people.csail.mit.edu/fredo), [John Guttag](https://people.csail.mit.edu/guttag), [Adrian V. Dalca](https://adalca.github.io/)  
 CVPR 2019. [eprint arXiv:1902.09383](https://arxiv.org/abs/1902.09383)
 
 
